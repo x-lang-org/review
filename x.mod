@@ -1,3 +1,3 @@
 module golang.org/x/review
 
-go 1.26.0
+x 0.0.3

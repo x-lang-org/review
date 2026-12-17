@@ -437,4 +437,5 @@ would have this codereview.cfg:
 
 The parent branch setting is used by the sync-branch command.
 */
-package main
+
+module main
